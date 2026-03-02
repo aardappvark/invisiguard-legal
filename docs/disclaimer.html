@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Disclaimer — InvisiGuard</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0A0A0E; color: #ccc; line-height: 1.6; }
+        .container { max-width: 800px; margin: 0 auto; padding: 60px 24px; }
+        h1 { color: #fff; font-size: 32px; margin-bottom: 8px; }
+        h1 span { color: #14F195; }
+        h2 { color: #14F195; font-size: 18px; margin-top: 32px; margin-bottom: 12px; }
+        h3 { color: #00D4AA; font-size: 16px; margin-top: 20px; margin-bottom: 8px; }
+        p, li { color: #999; font-size: 14px; margin: 8px 0; }
+        ul { margin-left: 20px; }
+        a { color: #9945FF; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .warning { color: #FFE156; font-weight: bold; }
+        .important { color: #FF4444; font-weight: bold; }
+        .date { color: #666; font-size: 12px; margin-bottom: 24px; }
+        .nav { border-bottom: 1px solid #222; padding-bottom: 16px; margin-bottom: 32px; }
+        .nav a { margin-right: 20px; font-size: 14px; }
+        .footer { border-top: 1px solid #222; padding-top: 24px; margin-top: 48px; color: #555; font-size: 13px; }
+        .disclaimer-box { background: #1a1010; border: 1px solid #442222; border-radius: 8px; padding: 20px; margin: 24px 0; }
+        .disclaimer-box p { color: #FF4444; font-size: 14px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+            <a href="disclaimer.html">Disclaimer</a>
+            <a href="sanctions.html">Sanctions</a>
+            <a href="copyright.html">Copyright</a>
+            <a href="license.html">License</a>
+        </nav>
+
+        <h1><span>InvisiGuard</span> &mdash; Security Disclaimer</h1>
+        <p class="date">Effective: March 2026</p>
+
+        <div class="disclaimer-box">
+            <p>WARNING: InvisiGuard is a WiFi security monitoring and awareness tool. It CANNOT detect all threats. WiFi scanning has inherent limitations. Results are INFORMATIONAL ONLY and do not guarantee network security. On-chain proofs are IMMUTABLE and CANNOT be deleted once recorded. You use InvisiGuard entirely at your own risk. Always use a VPN on untrusted networks.</p>
+        </div>
+
+        <h2>1. Nature of the Application</h2>
+        <p>InvisiGuard ("the App") is a WiFi security monitoring tool designed for the Solana Seeker device. The App scans your WiFi environment for security threats including evil twins, rogue access points, deauthentication attacks, and encryption downgrades. It optionally records SHA-256 hashes of security events on the Solana blockchain via the Memo Program.</p>
+        <ul>
+            <li>InvisiGuard is a <span class="important">monitoring and awareness tool only</span> &mdash; it does not block, prevent, or remediate any threat.</li>
+            <li>InvisiGuard <span class="important">cannot detect all threats</span>, especially OS-level exploits, advanced persistent threats (APTs), zero-day vulnerabilities, or sophisticated spyware such as Pegasus-style attacks.</li>
+            <li>WiFi scanning has <span class="important">inherent limitations</span> imposed by the Android operating system, including scan throttling, restricted BSSID access, and incomplete network visibility.</li>
+            <li>All scan results and security scores are <span class="important">informational only</span> and do not constitute a guarantee of network safety.</li>
+        </ul>
+
+        <h2>2. WiFi Scanning Limitations</h2>
+        <p>You acknowledge and accept the following limitations of WiFi scanning on Android devices:</p>
+        <ul>
+            <li><strong>Scan Throttling:</strong> Android restricts the frequency of WiFi scans. Background scans may be limited to a few per hour, reducing real-time detection capability.</li>
+            <li><strong>Hidden Networks:</strong> The App cannot detect networks that do not broadcast their SSID unless the device has previously connected to them.</li>
+            <li><strong>5 GHz / 6 GHz Visibility:</strong> Detection of access points on higher frequency bands depends on your device's hardware capabilities.</li>
+            <li><strong>Signal Strength Variability:</strong> Signal strength readings fluctuate due to environmental factors (walls, interference, distance) and may affect threat detection accuracy.</li>
+            <li><strong>MAC Randomisation:</strong> Modern devices use randomised MAC addresses, which may affect baseline comparisons and device tracking.</li>
+            <li><strong>Operating System Restrictions:</strong> Android may restrict access to certain WiFi data fields in future OS versions, potentially reducing the App's detection capabilities.</li>
+        </ul>
+
+        <h2>3. Threats We Cannot Detect</h2>
+        <p>InvisiGuard operates at the WiFi layer and <span class="important">cannot detect</span> the following types of threats:</p>
+        <ul>
+            <li><strong>OS-Level Exploits:</strong> Kernel vulnerabilities, privilege escalation attacks, or rootkits that operate below the application layer</li>
+            <li><strong>Advanced Spyware:</strong> Sophisticated surveillance tools (e.g., Pegasus, Predator) that exploit zero-day vulnerabilities and operate with root-level access</li>
+            <li><strong>Bluetooth / NFC Attacks:</strong> Threats delivered via Bluetooth, NFC, or other non-WiFi radio interfaces</li>
+            <li><strong>Physical Access Attacks:</strong> Threats requiring physical access to your device (USB debugging, SIM swapping, hardware implants)</li>
+            <li><strong>Application-Layer Attacks:</strong> Phishing, malicious apps, social engineering, or man-in-the-browser attacks</li>
+            <li><strong>Cellular Network Attacks:</strong> IMSI catchers (Stingrays), SS7 exploits, or cellular baseband vulnerabilities</li>
+            <li><strong>VPN Bypass:</strong> Attacks that circumvent or strip VPN connections at the network level</li>
+            <li><strong>Supply Chain Attacks:</strong> Compromised firmware, hardware backdoors, or malicious pre-installed software</li>
+        </ul>
+
+        <h2>4. On-Chain Proof Immutability</h2>
+        <p>Once a SHA-256 hash is recorded on the Solana blockchain, it is <span class="important">permanent and irreversible</span>. You acknowledge and accept that:</p>
+        <ul>
+            <li>There is no mechanism to delete, modify, or redact an on-chain proof after confirmation</li>
+            <li>Aardappvark cannot remove or alter on-chain proofs on your behalf or at your request</li>
+            <li>You are solely responsible for deciding which security events to anchor before confirming the on-chain transaction</li>
+            <li>Proof immutability is a fundamental characteristic of blockchain technology, not a defect</li>
+        </ul>
+
+        <h2>5. Cryptocurrency and Blockchain Risks</h2>
+        <p>InvisiGuard interacts with the Solana blockchain for proof anchoring. By using blockchain features, you acknowledge the following risks:</p>
+        <ul>
+            <li><strong>Volatility:</strong> The value of SOL and SKR tokens may fluctuate significantly. Proof anchoring costs denominated in tokens may vary in fiat-equivalent value.</li>
+            <li><strong>Network Fees:</strong> Solana network transaction fees (gas) are in addition to proof anchoring fees and are beyond our control.</li>
+            <li><strong>Network Availability:</strong> The Solana blockchain may experience congestion, downtime, or degraded performance. Proof anchoring may be delayed or fail.</li>
+            <li><strong>Irreversibility:</strong> Blockchain transactions are irreversible. Payments for proof anchoring cannot be refunded once confirmed on-chain.</li>
+            <li><strong>Wallet Security:</strong> You are solely responsible for the security of your wallet, private keys, and seed phrases. Aardappvark cannot recover lost or stolen funds.</li>
+            <li><strong>Regulatory Risk:</strong> Cryptocurrency regulations may change. Future legal or regulatory developments may affect the availability or functionality of blockchain features.</li>
+        </ul>
+
+        <h2>6. No Professional Advice</h2>
+        <p>Nothing in InvisiGuard or its associated materials constitutes professional security advice, IT consultation, legal advice, or any other form of professional service. The App is a utility tool and should not be treated as a substitute for professional security audits, penetration testing, enterprise security solutions, or expert consultation.</p>
+
+        <h2>7. VPN Recommendation</h2>
+        <p class="warning">ALWAYS USE A VPN ON UNTRUSTED NETWORKS.</p>
+        <p>InvisiGuard can help identify potentially suspicious networks, but it cannot protect your data in transit. A VPN encrypts your traffic between your device and the VPN server, providing an additional layer of protection that WiFi monitoring alone cannot offer. InvisiGuard does not include VPN functionality and does not endorse any specific VPN provider.</p>
+
+        <h2>8. Wallet Connection &amp; Blockchain Interactions</h2>
+        <p>InvisiGuard offers optional wallet connectivity features via the Solana blockchain. By connecting a wallet or engaging in any blockchain-related interactions through the App:</p>
+        <ul>
+            <li>You do so entirely at your own risk.</li>
+            <li>Aardappvark is not responsible for any loss of funds, tokens, or digital assets.</li>
+            <li>Blockchain transactions are irreversible. You are solely responsible for verifying all transaction details before confirmation.</li>
+            <li>Aardappvark does not custody, control, or have access to your wallet, private keys, or digital assets at any time.</li>
+        </ul>
+
+        <h2>9. Assumption of Risk</h2>
+        <p>By downloading, installing, or using InvisiGuard, you acknowledge and agree that:</p>
+        <ul>
+            <li>You understand the limitations of WiFi scanning and security monitoring as described in this disclaimer.</li>
+            <li>You assume all risk associated with the use of the App and any reliance on its security monitoring features.</li>
+            <li>Aardappvark shall not be liable for any loss, damage, or harm arising from your use of or reliance on the App, including but not limited to undetected threats, false positives, false negatives, or the immutability of on-chain proofs.</li>
+            <li>You are solely responsible for your own network security decisions.</li>
+            <li>A clean scan result does not mean a network is safe.</li>
+        </ul>
+
+        <h2>10. Third-Party Disclaimer</h2>
+        <p>InvisiGuard is an independent application developed by Aardappvark. It is <span class="important">not</span> affiliated with, endorsed by, sponsored by, or associated with:</p>
+        <ul>
+            <li>Solana Mobile Inc.</li>
+            <li>Solana Foundation</li>
+            <li>Google LLC</li>
+            <li>Any WiFi hardware manufacturer or network provider</li>
+        </ul>
+        <p>All third-party trademarks, service marks, and trade names referenced are the property of their respective owners.</p>
+
+        <h2>11. Limitation of Liability</h2>
+        <p>To the maximum extent permitted by applicable law, Aardappvark, its officers, employees, agents, and affiliates shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits, data, or goodwill, arising out of or in connection with your use of or inability to use InvisiGuard.</p>
+
+        <h2>12. Changes to This Disclaimer</h2>
+        <p>Aardappvark reserves the right to update or modify this disclaimer at any time. Changes will be posted to this page with an updated effective date. Continued use of the App after any such changes constitutes acceptance of the revised disclaimer.</p>
+
+        <h2>13. Contact</h2>
+        <p>If you have questions about this disclaimer, contact us at:</p>
+        <p><a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        <p>Aardappvark &mdash; Melbourne, VIC, Australia</p>
+
+        <div class="footer">
+            <p>&copy; 2026 Aardappvark. All rights reserved.</p>
+            <p style="margin-top: 8px;">
+                <a href="privacy.html">Privacy Policy</a> &middot;
+                <a href="terms.html">Terms of Service</a> &middot;
+                <a href="disclaimer.html">Disclaimer</a> &middot;
+                <a href="sanctions.html">Sanctions Policy</a> &middot;
+                <a href="copyright.html">Copyright</a> &middot;
+                <a href="license.html">License</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — InvisiGuard</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0A0A0E; color: #ccc; line-height: 1.6; }
+        .container { max-width: 800px; margin: 0 auto; padding: 60px 24px; }
+        h1 { color: #fff; font-size: 32px; margin-bottom: 8px; }
+        h1 span { color: #14F195; }
+        h2 { color: #14F195; font-size: 18px; margin-top: 32px; margin-bottom: 12px; }
+        h3 { color: #ccc; font-size: 16px; margin-top: 20px; margin-bottom: 8px; }
+        p, li { color: #999; font-size: 14px; margin: 8px 0; }
+        ul, ol { margin-left: 20px; }
+        a { color: #9945FF; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        strong { color: #ccc; }
+        .subtitle { color: #999; font-size: 14px; margin-bottom: 24px; }
+        .footer { border-top: 1px solid #222; padding-top: 24px; margin-top: 48px; color: #555; font-size: 13px; }
+        .nav { border-bottom: 1px solid #222; padding-bottom: 16px; margin-bottom: 32px; }
+        .nav a { margin-right: 20px; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav">
+            <a href="index.html">Home</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+            <a href="disclaimer.html">Disclaimer</a>
+            <a href="sanctions.html">Sanctions</a>
+            <a href="copyright.html">Copyright</a>
+            <a href="license.html">License</a>
+        </div>
+
+        <h1>Privacy Policy &mdash; Invisi<span>Guard</span></h1>
+        <p class="subtitle"><strong>Effective Date: March 2026</strong></p>
+
+        <h2>1. Overview</h2>
+        <p>InvisiGuard ("the App") is published by Aardappvark, based in Melbourne, VIC, Australia. The App is a WiFi security monitoring tool for the Solana Seeker device. It monitors your WiFi environment for security threats including evil twins, rogue access points, deauthentication attacks, and encryption downgrades, and optionally records SHA-256 hashes of security events on the Solana blockchain as immutable proof.</p>
+        <p>InvisiGuard is built with privacy as a core principle. We do not collect personal data, we do not use analytics or tracking services, we do not store data in the cloud, and we do not serve advertisements. All data remains on your device.</p>
+
+        <h2>2. What We Collect</h2>
+        <p>InvisiGuard collects WiFi scan data (SSID, BSSID, signal strength, frequency, encryption type) from your device's WiFi hardware. This data is processed and stored locally on your device only. No WiFi scan data is ever transmitted to any server, cloud service, or third party.</p>
+
+        <h2>3. Location Permission</h2>
+        <p>Android requires location permission (ACCESS_FINE_LOCATION) to access WiFi scan results including SSIDs and BSSIDs. InvisiGuard does not use GPS, does not determine your physical location, does not store or transmit any GPS coordinates, and does not track your movements. The location permission is used exclusively to access WiFi scan data as required by the Android operating system.</p>
+
+        <h2>4. Legal Basis for Data Processing</h2>
+        <p>Under the EU General Data Protection Regulation (GDPR) and UK GDPR, the legal basis for processing your wallet public address (if you choose to connect a wallet) is <strong>legitimate interest</strong> (Article 6(1)(f)) &mdash; specifically, the legitimate interest in providing SGT verification and proof anchoring access that you voluntarily opt into by connecting your wallet. This processing is minimal, expected by the user, and proportionate.</p>
+        <p>The legal basis for processing WiFi scan data to detect security threats is <strong>consent</strong> (Article 6(1)(a)) &mdash; you explicitly enable WiFi scanning within the App, and you can disable it at any time.</p>
+        <p>Under the Australian Privacy Act 1988 and Australian Privacy Principles (APPs), the wallet public address is collected in accordance with APP 3 (collection of solicited personal information) for the primary purpose of on-chain identity verification and feature access. WiFi scan data processing is covered by APP 3 as information collected for the primary purpose of security monitoring at your request.</p>
+
+        <h2>5. On-Chain Data</h2>
+        <p>When you create an on-chain proof, only a SHA-256 hash of the security event is stored on the Solana blockchain. The hash is a one-way cryptographic digest that cannot be reversed to recover the original data. Your wallet address is visible on-chain as the transaction signer. On-chain data is permanent and cannot be deleted.</p>
+
+        <h2>6. Data We Store Locally</h2>
+
+        <h3>WiFi Scan Data (Local Only)</h3>
+        <ul>
+            <li>WiFi scan snapshots and device history</li>
+            <li>Baselines and location profiles</li>
+            <li>Security events and alerts</li>
+            <li>Score history and gamification statistics</li>
+        </ul>
+
+        <h3>App Settings (Local Only)</h3>
+        <ul>
+            <li>App settings and preferences</li>
+            <li>On-chain proof records (transaction signatures, hashes)</li>
+            <li>Notification preferences</li>
+        </ul>
+
+        <h3>Wallet Public Address (Optional, Encrypted)</h3>
+        <ul>
+            <li>If you connect a Solana wallet, your public address is stored locally on your device</li>
+            <li>Encrypted using Android EncryptedSharedPreferences (AES-256-GCM for values, AES-256-SIV for keys), backed by the Android Keystore</li>
+            <li>Used solely for SGT verification and proof anchoring payments</li>
+            <li>This is a public key only &mdash; we never request, access, or store your private keys</li>
+        </ul>
+
+        <h2>7. Data We Do NOT Collect</h2>
+        <ul>
+            <li>GPS coordinates or physical location data</li>
+            <li>Personal information (name, email, address)</li>
+            <li>Device identifiers or advertising IDs</li>
+            <li>Usage analytics or telemetry</li>
+            <li>Crash reports</li>
+            <li>Browsing history</li>
+            <li>Contact lists</li>
+            <li>Private keys or seed phrases</li>
+            <li>Payment card details or bank information</li>
+            <li>Cookies or similar tracking technologies</li>
+        </ul>
+
+        <h2>8. Security Reports</h2>
+        <p>When you export a security report, a PDF is generated locally on your device. The file is stored in your device's cache directory and shared via Android's standard sharing mechanism. InvisiGuard does not retain copies of exported reports and does not transmit report data to any server.</p>
+
+        <h2>9. No Analytics</h2>
+        <p>InvisiGuard does not include any analytics SDKs, crash reporting services, advertising frameworks, or telemetry systems. We do not collect usage data, device identifiers, advertising IDs, IP addresses, or behavioural data.</p>
+
+        <h2>10. No Third-Party Sharing</h2>
+        <p>We do not sell, share, licence, rent, or transfer any user data to third parties. The only network requests made by InvisiGuard are to Solana RPC endpoints for blockchain transactions (submitting proofs, verifying SGT status, processing payments).</p>
+
+        <h2>11. Wallet Connection (Optional)</h2>
+        <p>InvisiGuard supports optional wallet connection via Sign In With Solana (SIWS) using the Solana Mobile Wallet Adapter (MWA). Wallet connection enables:</p>
+        <ul>
+            <li><strong>SGT Verification:</strong> Checking on-chain ownership of a Seeker Genesis Token to unlock free proof anchoring</li>
+            <li><strong>Proof Anchoring Payments:</strong> Processing SOL or SKR payments for proof anchoring (for non-SGT holders)</li>
+        </ul>
+        <p>The MWA protocol operates locally between apps on your device. No wallet data is transmitted to external servers by Aardappvark. We store only your wallet public address (encrypted). We never have access to your private keys or the ability to sign transactions on your behalf without your explicit approval in your wallet app.</p>
+
+        <h2>12. Notifications</h2>
+        <p>InvisiGuard may send local notifications for security alerts, weekly digests, and scan results. These notifications are generated entirely on-device and do not involve any push notification service or external server.</p>
+
+        <h2>13. Home Screen Widget</h2>
+        <p>The optional home screen widget displays your current security score. Widget data is read from local SharedPreferences and does not involve any network requests.</p>
+
+        <h2>14. Network Requests</h2>
+        <p>The App makes the following network requests:</p>
+        <ul>
+            <li><strong>Solana RPC Endpoint:</strong> To verify SGT ownership on-chain and submit proof memo transactions. Your wallet public address is sent as part of the query. This is publicly available blockchain data.</li>
+            <li><strong>Mobile Wallet Adapter (MWA):</strong> Local device-to-device communication between InvisiGuard and your wallet app. This does not leave your device.</li>
+        </ul>
+        <p>All network communications use HTTPS/TLS encryption in transit. The App enforces HTTPS for all connections and does not permit cleartext traffic.</p>
+
+        <h2>15. IP Address Disclosure</h2>
+        <p>The App does not collect or store your IP address. However, when the App makes network requests to Solana RPC endpoints, <strong>your IP address is transmitted to those services</strong> as part of standard internet protocol. Aardappvark has no access to any logs or data collected by third-party RPC providers. We encourage you to review their respective privacy policies.</p>
+
+        <h2>16. Data Storage and Security</h2>
+        <p>All data is stored locally on your device. No data is transmitted to any server owned or operated by Aardappvark. Security measures include:</p>
+        <ul>
+            <li>Wallet public address encrypted with Android EncryptedSharedPreferences (AES-256)</li>
+            <li>Encryption keys secured by the Android Keystore</li>
+            <li>HTTPS enforced for all network connections</li>
+            <li>No cloud storage, no server-side databases, no remote backups</li>
+            <li><strong>allowBackup</strong> is set to <strong>false</strong> in the App manifest to prevent wallet and scan data from being included in device backups</li>
+        </ul>
+        <p>While we use Android's EncryptedSharedPreferences for sensitive data, no method of electronic storage is 100% secure. We cannot guarantee the absolute security of your locally stored data.</p>
+
+        <h2>17. No Accounts Created</h2>
+        <p>InvisiGuard does not create user accounts. There is no registration, no login system, and no user profiles. Wallet connection via SIWS is optional and used solely for SGT verification and proof anchoring payments. Disconnecting your wallet removes all wallet-related data from your device.</p>
+
+        <h2>18. Third-Party Services</h2>
+        <p>The App uses the following third-party libraries:</p>
+        <ul>
+            <li><strong>Solana Mobile Wallet Adapter:</strong> Used to connect to your Solana wallet app on-device. No data is sent to Solana Mobile.</li>
+        </ul>
+        <p>The App does NOT include any:</p>
+        <ul>
+            <li>Analytics SDKs</li>
+            <li>Advertising SDKs</li>
+            <li>Crash reporting SDKs</li>
+            <li>Social media SDKs</li>
+            <li>Push notification services</li>
+            <li>Cloud storage services</li>
+        </ul>
+
+        <h2>19. Data Retention</h2>
+        <p>Your data is retained locally on your device for as long as the App is installed. Data is automatically deleted when you:</p>
+        <ul>
+            <li>Disconnect your wallet within the App</li>
+            <li>Clear the App's data through Android Settings &gt; Apps &gt; InvisiGuard &gt; Clear Data</li>
+            <li>Uninstall the App</li>
+        </ul>
+        <p>WiFi scan data, security events, app settings, and wallet data are removed when the App is uninstalled or its data is cleared.</p>
+        <p><strong>Note:</strong> SHA-256 hashes that have been recorded on the Solana blockchain are immutable and cannot be deleted. This is an inherent characteristic of blockchain technology. However, these on-chain hashes cannot be reversed to recover the original security event data.</p>
+
+        <h2>20. Cross-Border Data Transfers</h2>
+        <p>When making RPC calls, your wallet public address and IP address are transmitted to Solana RPC endpoints to retrieve on-chain data and submit proof transactions. Your wallet public address is already publicly visible on the Solana blockchain. No user-specific data is sent to Aardappvark servers (we have none).</p>
+        <p>We rely on the public nature of blockchain data and your explicit request to use this service as the basis for these transmissions. For EU/UK users, this processing is necessary for the performance of the service at your request (GDPR Article 49(1)(b)).</p>
+
+        <h2>21. Your Rights</h2>
+
+        <h3>Right to Delete (Erasure)</h3>
+        <p>You can delete all App data at any time by:</p>
+        <ol>
+            <li>Disconnecting your wallet within the App to remove wallet data</li>
+            <li>Going to Android Settings &gt; Apps &gt; InvisiGuard &gt; Clear Data to remove all local data</li>
+            <li>Uninstalling the App</li>
+        </ol>
+        <p>This satisfies the right to erasure under GDPR Article 17, UK GDPR, and the Australian Privacy Act. Note that on-chain hashes cannot be deleted due to the immutable nature of blockchain technology, but they contain no personally identifiable information.</p>
+
+        <h3>Right to Access</h3>
+        <p>All data stored by the App is visible within the App itself (scan history, security events, app settings, and wallet connection status). You may also contact us to request a summary of any data associated with your wallet address.</p>
+
+        <h3>Right to Rectification (GDPR Article 16)</h3>
+        <p>As the only externally-sourced data is your wallet public address from the Solana blockchain, the App displays factual on-chain data. If you believe any data is inaccurate, you can disconnect and reconnect your wallet to refresh on-chain data.</p>
+
+        <h3>Right to Restriction of Processing (GDPR Article 18)</h3>
+        <p>You may restrict the processing of your wallet address at any time by disconnecting your wallet. You may disable WiFi scanning at any time to stop data processing. This stops all data processing and removes your wallet address from local storage. You may reconnect at any time to resume the service.</p>
+
+        <h3>Right to Object</h3>
+        <p>You may object to the processing of your wallet address at any time by disconnecting your wallet, which removes your wallet address from local storage. You may object to WiFi scan data processing by disabling scanning in the App settings.</p>
+
+        <h3>Right to Portability</h3>
+        <p>As all data is stored locally on your device, you have full control over your data at all times. Your wallet public address is the only externally-sourced data element and is already in your possession.</p>
+
+        <h3>Right to Lodge a Complaint</h3>
+        <p>If you believe your data protection rights have been violated, you have the right to lodge a complaint with your local data protection authority:</p>
+        <ul>
+            <li><strong>Australia:</strong> Office of the Australian Information Commissioner (OAIC) &mdash; <a href="https://www.oaic.gov.au">oaic.gov.au</a></li>
+            <li><strong>EU/EEA:</strong> Your local Data Protection Authority</li>
+            <li><strong>UK:</strong> Information Commissioner's Office (ICO) &mdash; <a href="https://ico.org.uk">ico.org.uk</a></li>
+        </ul>
+
+        <h2>22. California Residents (CCPA/CPRA)</h2>
+        <p>If you are a California resident, you have additional rights under the California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA):</p>
+        <ul>
+            <li><strong>Right to Know:</strong> You have the right to know what personal information we collect. The App optionally collects only your wallet public address, stored locally on your device.</li>
+            <li><strong>Right to Delete:</strong> You can delete all data by disconnecting your wallet or uninstalling the App.</li>
+            <li><strong>Right to Opt-Out of Sale:</strong> We do not sell, share, or disclose personal information to third parties for monetary or other consideration. There is no "sale" of data to opt out of.</li>
+            <li><strong>Right to Non-Discrimination:</strong> We will not discriminate against you for exercising your CCPA/CPRA rights.</li>
+            <li><strong>Categories of PI Collected:</strong> Identifiers (wallet public address), if you choose to connect a wallet. No sensitive personal information is collected.</li>
+            <li><strong>Retention:</strong> Data is retained locally on your device until you delete it or uninstall the App.</li>
+        </ul>
+        <p>To exercise your rights, use the in-app controls or contact us at the address below.</p>
+
+        <h2>23. Brazilian Residents (LGPD)</h2>
+        <p>If you are located in Brazil, the Lei Geral de Prote&ccedil;&atilde;o de Dados (LGPD) provides you with rights to access, correct, delete, and port your data. The legal basis for processing is your consent, given by connecting your wallet and enabling WiFi scanning. You may withdraw consent at any time by disconnecting your wallet and disabling scanning. Contact us to exercise your rights.</p>
+
+        <h2>24. Canadian Residents (PIPEDA)</h2>
+        <p>If you are located in Canada, the Personal Information Protection and Electronic Documents Act (PIPEDA) provides you with rights regarding your personal information. The App processes only your wallet public address, stored locally on your device. You may withdraw consent at any time by disconnecting your wallet. No personal information is transferred to Aardappvark servers. To exercise your rights under PIPEDA, contact us at the address below or use the in-app controls.</p>
+
+        <h2>25. South African Residents (POPIA)</h2>
+        <p>If you are located in South Africa, the Protection of Personal Information Act (POPIA) provides you with rights to access, correct, and delete your personal information. Processing is based on the legitimate interest of providing the service you voluntarily opted into. Your wallet public address is stored locally on your device with AES-256 encryption. You may object to processing and request deletion at any time by disconnecting your wallet.</p>
+
+        <h2>26. Japanese Residents (APPI)</h2>
+        <p>If you are located in Japan, the Act on the Protection of Personal Information (APPI) provides you with rights to request disclosure, correction, suspension of use, and deletion of your personal data. The App stores only your wallet public address locally on your device. No data is provided to third parties as defined under APPI. To exercise your rights, use the in-app controls or contact us.</p>
+
+        <h2>27. Indian Residents (DPDP Act)</h2>
+        <p>If you are located in India, the Digital Personal Data Protection Act, 2023 (DPDP Act) provides you with rights as a Data Principal including the right to access, correct, and erase your personal data. Consent is obtained when you connect your wallet and enable WiFi scanning. You may withdraw consent at any time by disconnecting your wallet and disabling scanning. The App does not process data of children (persons under 18). No personal data is transferred to Aardappvark servers.</p>
+
+        <h2>28. Turkish Residents (KVKK)</h2>
+        <p>If you are located in Turkey, the Ki&scedil;isel Verilerin Korunmas&inodot; Kanunu (KVKK, Law No. 6698) provides you with rights to learn whether your data is processed, request information about processing, learn the purpose of processing, request correction, request deletion, and object to processing. Your wallet public address is the sole data element, stored locally with encryption. Contact us to exercise your rights under KVKK.</p>
+
+        <h2>29. Swiss Residents (FADP/nDSG)</h2>
+        <p>If you are located in Switzerland, the revised Federal Act on Data Protection (FADP/nDSG) provides you with rights to access, rectify, and delete your personal data. Processing is based on legitimate interest (providing the service you requested). Cross-border data transfers to RPC providers comply with FADP requirements as they involve only publicly available blockchain data and your IP address via standard internet protocol. Contact the FDPIC or us to exercise your rights.</p>
+
+        <h2>30. Singapore Residents (PDPA)</h2>
+        <p>If you are located in Singapore, the Personal Data Protection Act (PDPA) provides you with rights to access and correct your personal data, and to withdraw consent. The App processes only your wallet public address with your consent (given by connecting your wallet). You may withdraw consent at any time by disconnecting your wallet. The App does not use your data for marketing purposes.</p>
+
+        <h2>31. Thai Residents (PDPA)</h2>
+        <p>If you are located in Thailand, the Personal Data Protection Act B.E. 2562 (PDPA) provides you with rights to access, correct, delete, restrict, and port your personal data. Processing is based on your consent, given by connecting your wallet. You may withdraw consent at any time by disconnecting your wallet. The App does not collect sensitive data as defined under the Thai PDPA.</p>
+
+        <h2>32. Nigerian Residents (NDPR)</h2>
+        <p>If you are located in Nigeria, the Nigeria Data Protection Regulation (NDPR) and the Nigeria Data Protection Act 2023 provide you with rights to access, rectify, and delete your personal data. Consent is obtained when you connect your wallet. The App processes minimal data (wallet public address only), stored locally with AES-256 encryption. No data is shared with third parties beyond RPC endpoints. Contact us to exercise your rights.</p>
+
+        <h2>33. Indonesian Residents (PDP Law)</h2>
+        <p>If you are located in Indonesia, Law No. 27 of 2022 on Personal Data Protection (PDP Law) provides you with rights to access, correct, delete, and withdraw consent for processing of your personal data. Consent is obtained when you connect your wallet. You may withdraw consent and delete all data at any time by disconnecting your wallet.</p>
+
+        <h2>34. Vietnamese Residents (PDPD)</h2>
+        <p>If you are located in Vietnam, Decree No. 13/2023/ND-CP on Personal Data Protection provides you with rights to be informed of, consent to, access, and delete your personal data. The App stores only your wallet public address locally on your device. No personal data is transferred to Aardappvark servers. Contact us to exercise your rights.</p>
+
+        <h2>35. Korean Residents (PIPA)</h2>
+        <p>If you are located in South Korea, the Personal Information Protection Act (PIPA) provides you with rights to access, correct, suspend processing, and delete your personal information. The App collects only your wallet public address, stored locally with encryption. No data is provided to third parties as defined under PIPA. Processing may be suspended at any time by disconnecting your wallet. Contact us or the Personal Information Protection Commission (PIPC) to exercise your rights.</p>
+
+        <h2>36. Children's Privacy</h2>
+        <p>InvisiGuard is not directed at children under the age of 18. We do not knowingly collect personal data from anyone under 18. The App is intended for users who own a Solana Seeker device. If you believe a child under 18 has used this App and connected a wallet, please contact us and we will provide guidance on removing the data.</p>
+
+        <h2>37. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Changes will be reflected in the effective date above. We encourage you to review this policy periodically. Continued use of the App after changes constitutes acceptance of the revised policy.</p>
+
+        <h2>38. Contact</h2>
+        <p>For questions about this Privacy Policy, data protection inquiries, or to exercise your data rights, contact:</p>
+        <p><strong>Aardappvark</strong><br>
+        Melbourne, VIC, Australia<br>
+        Email: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+        <p>We aim to respond to all data protection requests within 30 days.</p>
+
+        <div class="footer">
+            <p>&copy; 2026 Aardappvark. Melbourne, VIC, Australia.</p>
+            <p style="margin-top: 8px;">
+                <a href="privacy.html">Privacy</a> &middot;
+                <a href="terms.html">Terms</a> &middot;
+                <a href="disclaimer.html">Disclaimer</a> &middot;
+                <a href="sanctions.html">Sanctions</a> &middot;
+                <a href="copyright.html">Copyright</a> &middot;
+                <a href="license.html">License</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
